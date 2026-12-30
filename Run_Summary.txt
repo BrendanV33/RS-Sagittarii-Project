@@ -1,0 +1,8 @@
+RS Sagittarii: TESS Sector 66, SPOC 120 seconds
+PHOEBE 2.5.4; Lightkurve 2.6.0
+501 requested model phases
+Observed points: 16446
+RMS residual: 0.031125501427050027
+Mean residual: -0.0045454833281267345
+Residual standard deviation: 0.03079180768319741
+Forward-model comparison; not an optimized fit.
