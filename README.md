@@ -1,6 +1,6 @@
 # RS Sagittarii — Eclipsing Binary Star Modeling
 
-**Brendan Valenzuela | Computational Physics | University of Dallas**
+**Brendan Valenzuela | Stellar Astrophysics | University of Dallas**
 
 This project investigates the eclipsing binary star system RS Sagittarii by constructing a physical binary-star model and comparing its predicted light curve with real photometric observations from NASA's Transiting Exoplanet Survey Satellite (TESS). The objective is to reproduce key features of the system's light curve and visualize its orbital dynamics and Roche geometry.
 
